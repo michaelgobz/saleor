@@ -30,6 +30,7 @@ dist/
 .env
 .venv
 env/
+*.whl
 venv/
 ENV/
 env-stable/
